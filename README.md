@@ -6,6 +6,9 @@
 Código adicionado:
 
 public void clean() throws Exception {
+
 		if (isEmpty()) throw new Exception("Lista Vazia");
+		
 		primeiro = null;
+		
 	}
